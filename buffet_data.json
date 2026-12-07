@@ -31,55 +31,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Black Friday(4@2429)",
-    "Price": 607,
-    "Original Price": 639
-  },
-  {
-    "Branch": "Koramangala",
-    "Branch ID": "14",
-    "Date": "2026-12-07",
-    "Slot Time": "12:30:00",
-    "Period": "Lunch",
-    "Customer Type": "Adult",
-    "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
-    "Price": 639,
-    "Original Price": 639
-  },
-  {
-    "Branch": "Koramangala",
-    "Branch ID": "14",
-    "Date": "2026-12-07",
-    "Slot Time": "12:30:00",
-    "Period": "Lunch",
-    "Customer Type": "Adult",
-    "Food Type": "VEG",
-    "Plan": "VEG",
-    "Price": 599,
-    "Original Price": 599
-  },
-  {
-    "Branch": "Koramangala",
-    "Branch ID": "14",
-    "Date": "2026-12-07",
-    "Slot Time": "12:30:00",
-    "Period": "Lunch",
-    "Customer Type": "Adult",
-    "Food Type": "NON-VEG",
-    "Plan": "NON-VEG",
-    "Price": 639,
-    "Original Price": 639
-  },
-  {
-    "Branch": "Koramangala",
-    "Branch ID": "14",
-    "Date": "2026-12-07",
-    "Slot Time": "12:30:00",
-    "Period": "Lunch",
-    "Customer Type": "Adult",
-    "Food Type": "NON-VEG",
-    "Plan": "Student (10-21 yrs)",
+    "Plan": "Veg / Non-Veg",
     "Price": 599,
     "Original Price": 639
   },
@@ -115,7 +67,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 639,
     "Original Price": 639
   },
@@ -187,7 +139,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 639,
     "Original Price": 639
   },
@@ -259,7 +211,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 639,
     "Original Price": 639
   },
@@ -367,7 +319,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 709,
     "Original Price": 709
   },
@@ -451,7 +403,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 709,
     "Original Price": 709
   },
@@ -535,7 +487,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 709,
     "Original Price": 709
   },
@@ -619,7 +571,7 @@
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Couple Deal",
+    "Plan": "Couple deal with 2 free beverages",
     "Price": 709,
     "Original Price": 709
   },
