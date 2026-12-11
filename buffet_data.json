@@ -2,19 +2,19 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Veg / Non-Veg",
     "Price": 599,
-    "Original Price": 639
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -26,19 +26,19 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Veg / Non-Veg",
     "Price": 599,
-    "Original Price": 639
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -50,31 +50,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2429)",
-    "Price": 607,
-    "Original Price": 639
+    "Plan": "Pay Day Deal(4@2399)",
+    "Price": 600,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
@@ -86,31 +86,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
     "Price": 599,
-    "Original Price": 639
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -122,31 +122,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2429)",
-    "Price": 607,
-    "Original Price": 639
+    "Plan": "Pay Day Deal(4@2399)",
+    "Price": 600,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
@@ -158,31 +158,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
     "Price": 599,
-    "Original Price": 639
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -194,31 +194,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2429)",
-    "Price": 607,
-    "Original Price": 639
+    "Plan": "Pay Day Deal(4@2399)",
+    "Price": 600,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
@@ -230,31 +230,31 @@
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 639,
-    "Original Price": 639
+    "Price": 649,
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
     "Price": 599,
-    "Original Price": 639
+    "Original Price": 649
   },
   {
     "Branch": "Koramangala",
     "Branch ID": "14",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -266,19 +266,19 @@
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Veg / Non-Veg",
-    "Price": 639,
-    "Original Price": 709
+    "Price": 649,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -290,79 +290,79 @@
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Sizzling 6@636",
-    "Price": 636,
-    "Original Price": 709
+    "Plan": "Sizzling 6@666",
+    "Price": 666,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2639)",
-    "Price": 660,
-    "Original Price": 709
+    "Plan": "Pay Day Deal(4@2679)",
+    "Price": 670,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "VEG",
     "Plan": "VEG",
-    "Price": 659,
-    "Original Price": 659
+    "Price": 669,
+    "Original Price": 669
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
-    "Price": 659,
-    "Original Price": 709
+    "Price": 669,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "12:30:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -374,79 +374,79 @@
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Sizzling 6@636",
-    "Price": 636,
-    "Original Price": 709
+    "Plan": "Sizzling 6@666",
+    "Price": 666,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2639)",
-    "Price": 660,
-    "Original Price": 709
+    "Plan": "Pay Day Deal(4@2679)",
+    "Price": 670,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "VEG",
     "Plan": "VEG",
-    "Price": 659,
-    "Original Price": 659
+    "Price": 669,
+    "Original Price": 669
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
-    "Price": 659,
-    "Original Price": 709
+    "Price": 669,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -458,79 +458,79 @@
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Sizzling 6@636",
-    "Price": 636,
-    "Original Price": 709
+    "Plan": "Sizzling 6@666",
+    "Price": 666,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2639)",
-    "Price": 660,
-    "Original Price": 709
+    "Plan": "Pay Day Deal(4@2679)",
+    "Price": 670,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "VEG",
     "Plan": "VEG",
-    "Price": 659,
-    "Original Price": 659
+    "Price": 669,
+    "Original Price": 669
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
-    "Price": 659,
-    "Original Price": 709
+    "Price": 669,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "13:30:00",
     "Period": "Lunch",
     "Customer Type": "Child",
@@ -542,79 +542,79 @@
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Sizzling 6@636",
-    "Price": 636,
-    "Original Price": 709
+    "Plan": "Sizzling 6@666",
+    "Price": 666,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
-    "Plan": "Pay Day Deal(4@2639)",
-    "Price": 660,
-    "Original Price": 709
+    "Plan": "Pay Day Deal(4@2679)",
+    "Price": 670,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Couple deal with 2 free beverages",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "VEG",
     "Plan": "VEG",
-    "Price": 659,
-    "Original Price": 659
+    "Price": 669,
+    "Original Price": 669
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "NON-VEG",
-    "Price": 709,
-    "Original Price": 709
+    "Price": 719,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Adult",
     "Food Type": "NON-VEG",
     "Plan": "Student (10-21 yrs)",
-    "Price": 659,
-    "Original Price": 709
+    "Price": 669,
+    "Original Price": 719
   },
   {
     "Branch": "Indiranagar",
     "Branch ID": "133",
-    "Date": "2026-12-10",
+    "Date": "2026-12-11",
     "Slot Time": "14:00:00",
     "Period": "Lunch",
     "Customer Type": "Child",
